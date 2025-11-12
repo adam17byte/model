@@ -1,0 +1,6 @@
+atap
+dinding
+cat
+pintu
+lantai
+
